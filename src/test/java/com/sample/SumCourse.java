@@ -28,7 +28,8 @@ public class SumCourse {
 		}
 		System.out.println(sum);
 		int pur_amt =  js.getInt("dashboard.purchaseAmount");
-		System.out.println(pur_amt);	//assert.assertEquals(sum, pur_amt);
+		System.out.println(pur_amt);	
+		assert.assertEquals(sum, pur_amt);
 	}
 
 }
